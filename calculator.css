@@ -3,6 +3,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    min-width: 100vw;
     margin: 0;
     background-color: #F1F0ED;
 }
@@ -66,4 +67,8 @@ button {
     border-radius: 8px;
     font: 15px "Arial", sans-serif;
     color: #817864;
+}
+
+button:hover {
+    background-color: #E0DED7;
 }
